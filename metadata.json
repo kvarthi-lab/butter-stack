@@ -1,0 +1,6 @@
+{
+  "name": "Butter Stack",
+  "description": "A cozy cartoon pancake stacking game with a smiling spatula, physics wobble, and live topping customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
